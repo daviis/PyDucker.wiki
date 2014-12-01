@@ -1,6 +1,6 @@
 # PyDucker
 
-Welcome to the **PyDucker **wiki!
+Welcome to the **PyDucker** wiki!
 
 This is still a work in progress so check back frequently for updates.
 
