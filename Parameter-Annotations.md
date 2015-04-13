@@ -14,5 +14,5 @@ The special rules are for multiple variables of the same name or lists, tuples a
 * For variables of the same type it is done as `@varNameOne,varNameTwo,...,varNameN:varType`
 * Lists of homogeneous types: `@listName:[*]listType[*]` where there should be at least one * at the beginning or end. 
 * Lists of non-homogeneous types: `@listName:*`
-* Dictionaries: `@dictName:[**]keyType[**]`
+* Dictionaries: `@dictName:[**]keyType:valueType[**]`
 * Tupes: `@varName:[^]tupleType[^]`
